@@ -87,6 +87,6 @@ The server binds to loopback only. It polls every three seconds and reads local 
 npm test
 ```
 
-Roadmap: better session correlation, richer project-level progress, clearer attention signals, and more expressive office animations.
+Roadmap: a durable task graph, accepted deliverable dependencies, shared context and versioned handoffs, followed by human-reviewed assignment suggestions and conflict awareness. See the [Coordination Roadmap](docs/COORDINATION_ROADMAP.md) for implementation phases, acceptance criteria and evaluation metrics. These are planned capabilities, not features shipped in v0.4.
 
 **Make invisible computation visible.**
